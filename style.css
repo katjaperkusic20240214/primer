@@ -1,0 +1,84 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    padding: 0 5%;
+    background: #080808;
+    color: #f3f3f3;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+}
+a { color: inherit; }
+.navigacija {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+}
+.logo, .nav-linkovi a {
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.logo { font-weight: 500; }
+.nav-linkovi { display: flex; gap: 30px; }
+.nav-linkovi a { color: #bdbdbd; transition: color .25s; }
+.nav-linkovi a:hover, .tekst-link:hover { color: #fff; }
+.hero {
+    min-height: 440px;
+    padding: 105px 15px 85px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.nadnaslov {
+    color: #999;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+h1, h2, h3 { font-family: 'Playfair Display', serif; font-weight: 400; }
+.hero h1 { margin: 18px 0; font-size: clamp(42px, 7vw, 76px); letter-spacing: -1.5px; }
+.uvod { max-width: 560px; color: #aaa; line-height: 1.8; font-size: 15px; }
+.tekst-link { margin-top: 35px; text-decoration: none; font-size: 10px; letter-spacing: 2px; transition: color .25s; }
+.tekst-link span { margin-left: 10px; font-size: 16px; }
+.sekcija { padding: 45px 0 100px; }
+.sekcija-naslov { text-align: center; margin-bottom: 45px; }
+.sekcija-naslov h2, .about h2 { font-size: 38px; margin: 12px 0; }
+.sekcija-naslov > p:last-child { color: #999; font-size: 14px; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.kartica { display: block; min-width: 0; text-decoration: none; border: 1px solid #333; background: #0d0d0d; overflow: hidden; transition: border-color .3s, transform .3s; }
+.kartica:hover { border-color: #aaa; transform: translateY(-5px); }
+.kartica img { display: block; width: 100%; height: 260px; object-fit: cover; transition: transform .5s; }
+.kartica:hover img { transform: scale(1.025); }
+.kartica-tekst { padding: 20px 20px 22px; }
+.kartica-tekst > span { color: #888; font-size: 9px; letter-spacing: 2px; }
+.kartica h3 { font-size: 22px; margin: 12px 0 17px; }
+.kartica p { margin: 0; color: #aaa; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+.strelica { float: right; color: #fff; font-size: 17px; }
+.about { max-width: 760px; margin: 0 auto 100px; padding: 55px 30px; text-align: center; border-top: 1px solid #333; border-bottom: 1px solid #333; }
+.about h2 { margin: 10px 0 20px; }
+.about-tekst { color: #aaa; font-size: 15px; line-height: 2; }
+.detalji { max-width: 900px; width: 100%; margin: 65px auto 90px; text-align: center; }
+.detalji img { display: block; width: 100%; max-height: 560px; object-fit: contain; margin: 0 auto 40px; }
+.detalji h2 { font-size: 36px; margin: 20px 0; }
+.detalji p { max-width: 760px; margin: 0 auto; color: #bbb; font-size: 16px; line-height: 2; text-align: left; white-space: pre-line; }
+.povratak { display: inline-block; margin-top: 35px; padding: 13px 22px; border: 1px solid #777; text-decoration: none; color: #eee; font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; transition: background .25s, color .25s; }
+.povratak:hover { background: #f3f3f3; color: #080808; }
+footer { border-top: 1px solid #333; padding: 25px 0; text-align: center; color: #777; font-size: 9px; letter-spacing: 2px; }
+@media (max-width: 800px) { .grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) {
+    body { padding: 0 20px; }
+    .navigacija { align-items: flex-start; padding: 22px 0; gap: 20px; flex-direction: column; }
+    .nav-linkovi { gap: 20px; }
+    .hero { min-height: 370px; padding: 75px 0; }
+    .grid { grid-template-columns: 1fr; }
+    .kartica img { height: 240px; }
+    .sekcija-naslov h2, .detalji h2 { font-size: 30px; }
+    .about { padding: 40px 5px; }
+    .detalji { margin-top: 40px; }
+}
